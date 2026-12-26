@@ -18,6 +18,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/SnehaGupta105/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3693-climbing-stairs-ii](https://github.com/SnehaGupta105/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SnehaGupta105/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/SnehaGupta105/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/SnehaGupta105/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/SnehaGupta105/DSA/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/SnehaGupta105/DSA/tree/master/3903-smallest-stable-index-i) |
@@ -39,6 +40,7 @@
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SnehaGupta105/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SnehaGupta105/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3842-toggle-light-bulbs](https://github.com/SnehaGupta105/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -103,6 +105,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SnehaGupta105/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SnehaGupta105/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SnehaGupta105/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3842-toggle-light-bulbs](https://github.com/SnehaGupta105/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/SnehaGupta105/DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Enumeration
 |  |
@@ -119,6 +122,7 @@
 | [0054-spiral-matrix](https://github.com/SnehaGupta105/DSA/tree/master/0054-spiral-matrix) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SnehaGupta105/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SnehaGupta105/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/SnehaGupta105/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Ordered Set
 |  |
 | ------- |
