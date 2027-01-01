@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/SnehaGupta105/DSA/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/SnehaGupta105/DSA/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SnehaGupta105/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SnehaGupta105/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sliding Window
@@ -144,4 +145,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SnehaGupta105/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SnehaGupta105/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
