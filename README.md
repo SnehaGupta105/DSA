@@ -81,6 +81,7 @@
 | [0020-valid-parentheses](https://github.com/SnehaGupta105/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/SnehaGupta105/DSA/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/SnehaGupta105/DSA/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/SnehaGupta105/DSA/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/SnehaGupta105/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/SnehaGupta105/DSA/tree/master/0856-score-of-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SnehaGupta105/DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -92,6 +93,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SnehaGupta105/DSA/tree/master/0020-valid-parentheses) |
+| [0394-decode-string](https://github.com/SnehaGupta105/DSA/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/SnehaGupta105/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/SnehaGupta105/DSA/tree/master/0856-score-of-parentheses) |
 ## Backtracking
@@ -153,4 +155,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SnehaGupta105/DSA/tree/master/0278-first-bad-version) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/SnehaGupta105/DSA/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
